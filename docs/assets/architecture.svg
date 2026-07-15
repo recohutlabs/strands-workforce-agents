@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Strands workforce agents architecture</title>
+  <desc id="desc">Five specialized agents coordinate through persisted task, course, assessment, evidence, and skill state. They do not call one another directly.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="1" stop-color="#111a31"/>
+    </linearGradient>
+    <linearGradient id="agent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15345f"/>
+      <stop offset="1" stop-color="#14274c"/>
+    </linearGradient>
+    <linearGradient id="state" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3f1f60"/>
+      <stop offset="1" stop-color="#291845"/>
+    </linearGradient>
+    <linearGradient id="human" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5a3518"/>
+      <stop offset="1" stop-color="#3d2819"/>
+    </linearGradient>
+    <linearGradient id="outcome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#134a43"/>
+      <stop offset="1" stop-color="#123732"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".28"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7f91ad"/>
+    </marker>
+    <style>
+      .title { font: 700 46px Inter, ui-sans-serif, system-ui, sans-serif; fill: #f5f8ff; letter-spacing: -.8px; }
+      .subtitle { font: 400 21px Inter, ui-sans-serif, system-ui, sans-serif; fill: #9eacc3; }
+      .node-title { font: 700 19px Inter, ui-sans-serif, system-ui, sans-serif; fill: #f5f8ff; }
+      .node-copy { font: 400 15px Inter, ui-sans-serif, system-ui, sans-serif; fill: #bac6d8; }
+      .pill { font: 700 12px Inter, ui-sans-serif, system-ui, sans-serif; letter-spacing: 1.6px; }
+      .label { font: 600 14px Inter, ui-sans-serif, system-ui, sans-serif; fill: #8fa0ba; }
+      .arrow { fill: none; stroke: #7f91ad; stroke-width: 2.6; marker-end: url(#arrow); }
+      .feedback { fill: none; stroke: #55d6be; stroke-width: 3; stroke-dasharray: 8 8; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <circle cx="1460" cy="80" r="260" fill="#1d4ed8" opacity=".08"/>
+  <circle cx="120" cy="960" r="300" fill="#a855f7" opacity=".07"/>
+
+  <text x="76" y="82" class="title">Independent agents. Shared business truth.</text>
+  <text x="76" y="119" class="subtitle">Every handoff is a persisted fact—not a private conversation between agents.</text>
+
+  <g transform="translate(1115 54)">
+    <rect width="120" height="30" rx="15" fill="#15345f" stroke="#4f9cff"/>
+    <text x="60" y="20" text-anchor="middle" class="pill" fill="#7db4ff">AGENT</text>
+    <rect x="132" width="120" height="30" rx="15" fill="#3f1f60" stroke="#c084fc"/>
+    <text x="192" y="20" text-anchor="middle" class="pill" fill="#d6a6ff">STATE</text>
+    <rect x="264" width="120" height="30" rx="15" fill="#5a3518" stroke="#f6ad55"/>
+    <text x="324" y="20" text-anchor="middle" class="pill" fill="#ffc97c">HUMAN</text>
+  </g>
+
+  <!-- Row 1 -->
+  <g filter="url(#shadow)">
+    <rect x="70" y="190" width="190" height="110" rx="18" fill="url(#state)" stroke="#9b6fd3" stroke-width="2"/>
+    <text x="165" y="226" text-anchor="middle" class="node-title">New task</text>
+    <text x="165" y="255" text-anchor="middle" class="node-copy">AWS 5 · SQL 4</text>
+    <text x="165" y="278" text-anchor="middle" class="node-copy">profile pending</text>
+
+    <rect x="325" y="175" width="230" height="140" rx="20" fill="url(#agent)" stroke="#4f9cff" stroke-width="2"/>
+    <text x="440" y="218" text-anchor="middle" class="node-title">Task Skill Agent</text>
+    <text x="440" y="250" text-anchor="middle" class="node-copy">maps language to</text>
+    <text x="440" y="273" text-anchor="middle" class="node-copy">catalogued skill IDs</text>
+
+    <rect x="620" y="190" width="220" height="110" rx="18" fill="url(#state)" stroke="#9b6fd3" stroke-width="2"/>
+    <text x="730" y="226" text-anchor="middle" class="node-title">Task Skill Matrix</text>
+    <text x="730" y="255" text-anchor="middle" class="node-copy">validated levels</text>
+    <text x="730" y="278" text-anchor="middle" class="node-copy">and weights</text>
+
+    <rect x="905" y="175" width="230" height="140" rx="20" fill="url(#agent)" stroke="#4f9cff" stroke-width="2"/>
+    <text x="1020" y="218" text-anchor="middle" class="node-title">Allocation Agent</text>
+    <text x="1020" y="250" text-anchor="middle" class="node-copy">reads both matrices</text>
+    <text x="1020" y="273" text-anchor="middle" class="node-copy">and current capacity</text>
+
+    <rect x="1200" y="190" width="320" height="110" rx="18" fill="url(#state)" stroke="#9b6fd3" stroke-width="2"/>
+    <text x="1360" y="226" text-anchor="middle" class="node-title">No-safe-candidate decision</text>
+    <text x="1360" y="255" text-anchor="middle" class="node-copy">Neha: AWS 5 · SQL 3</text>
+    <text x="1360" y="278" text-anchor="middle" class="node-copy">one verified gap</text>
+  </g>
+
+  <path d="M260 245 H315" class="arrow"/>
+  <path d="M555 245 H610" class="arrow"/>
+  <path d="M840 245 H895" class="arrow"/>
+  <path d="M1135 245 H1190" class="arrow"/>
+
+  <!-- Employee matrix feeding first allocation -->
+  <g filter="url(#shadow)">
+    <rect x="905" y="355" width="230" height="92" rx="18" fill="url(#state)" stroke="#9b6fd3" stroke-width="2"/>
+    <text x="1020" y="391" text-anchor="middle" class="node-title">Employee Skill Matrix</text>
+    <text x="1020" y="420" text-anchor="middle" class="node-copy">evidence-backed levels</text>
+  </g>
+  <path d="M1020 355 V325" class="arrow"/>
+
+  <!-- Row 2 -->
+  <g filter="url(#shadow)">
+    <rect x="1200" y="490" width="320" height="125" rx="20" fill="url(#agent)" stroke="#4f9cff" stroke-width="2"/>
+    <text x="1360" y="532" text-anchor="middle" class="node-title">Upskilling Agent</text>
+    <text x="1360" y="563" text-anchor="middle" class="node-copy">selects the smallest course</text>
+    <text x="1360" y="586" text-anchor="middle" class="node-copy">that closes the real task gap</text>
+
+    <rect x="915" y="505" width="220" height="95" rx="18" fill="url(#state)" stroke="#9b6fd3" stroke-width="2"/>
+    <text x="1025" y="541" text-anchor="middle" class="node-title">Course assignment</text>
+    <text x="1025" y="570" text-anchor="middle" class="node-copy">Neha · SQL level 4</text>
+
+    <rect x="650" y="505" width="200" height="95" rx="18" fill="url(#human)" stroke="#e4a152" stroke-width="2"/>
+    <text x="750" y="541" text-anchor="middle" class="node-title">Employee</text>
+    <text x="750" y="570" text-anchor="middle" class="node-copy">marks course complete</text>
+
+    <rect x="355" y="490" width="230" height="125" rx="20" fill="url(#agent)" stroke="#4f9cff" stroke-width="2"/>
+    <text x="470" y="532" text-anchor="middle" class="node-title">Assessment Agent</text>
+    <text x="470" y="563" text-anchor="middle" class="node-copy">requests a task-specific</text>
+    <text x="470" y="586" text-anchor="middle" class="node-copy">executable assessment</text>
+
+    <rect x="70" y="505" width="220" height="95" rx="18" fill="url(#state)" stroke="#9b6fd3" stroke-width="2"/>
+    <text x="180" y="541" text-anchor="middle" class="node-title">Assessment</text>
+    <text x="180" y="570" text-anchor="middle" class="node-copy">controlled AWS-cost data</text>
+  </g>
+  <path d="M1360 300 V480" class="arrow"/>
+  <path d="M1200 552 H1145" class="arrow"/>
+  <path d="M915 552 H860" class="arrow"/>
+  <path d="M650 552 H595" class="arrow"/>
+  <path d="M355 552 H300" class="arrow"/>
+
+  <!-- Row 3 -->
+  <g filter="url(#shadow)">
+    <rect x="70" y="690" width="220" height="95" rx="18" fill="url(#human)" stroke="#e4a152" stroke-width="2"/>
+    <text x="180" y="726" text-anchor="middle" class="node-title">Learner submission</text>
+    <text x="180" y="755" text-anchor="middle" class="node-copy">immutable + versioned</text>
+
+    <rect x="355" y="675" width="230" height="125" rx="20" fill="url(#agent)" stroke="#4f9cff" stroke-width="2"/>
+    <text x="470" y="717" text-anchor="middle" class="node-title">Assessment Agent</text>
+    <text x="470" y="748" text-anchor="middle" class="node-copy">invokes deterministic grading</text>
+    <text x="470" y="771" text-anchor="middle" class="node-copy">without rewriting it</text>
+
+    <rect x="650" y="690" width="200" height="95" rx="18" fill="url(#state)" stroke="#9b6fd3" stroke-width="2"/>
+    <text x="750" y="726" text-anchor="middle" class="node-title">Verified evidence</text>
+    <text x="750" y="755" text-anchor="middle" class="node-copy">pass only · exactly once</text>
+
+    <rect x="915" y="675" width="220" height="125" rx="20" fill="url(#agent)" stroke="#4f9cff" stroke-width="2"/>
+    <text x="1025" y="717" text-anchor="middle" class="node-title">Employee Skill Agent</text>
+    <text x="1025" y="748" text-anchor="middle" class="node-copy">publishes only the</text>
+    <text x="1025" y="771" text-anchor="middle" class="node-copy">verified matrix delta</text>
+
+    <rect x="1200" y="690" width="320" height="95" rx="18" fill="url(#state)" stroke="#9b6fd3" stroke-width="2"/>
+    <text x="1360" y="726" text-anchor="middle" class="node-title">Employee Skill Matrix</text>
+    <text x="1360" y="755" text-anchor="middle" class="node-copy">Neha: AWS 5 · SQL 4</text>
+  </g>
+  <path d="M180 600 V680" class="arrow"/>
+  <path d="M290 737 H345" class="arrow"/>
+  <path d="M585 737 H640" class="arrow"/>
+  <path d="M850 737 H905" class="arrow"/>
+  <path d="M1135 737 H1190" class="arrow"/>
+
+  <!-- Outcome -->
+  <g filter="url(#shadow)">
+    <rect x="990" y="860" width="250" height="95" rx="20" fill="url(#agent)" stroke="#4f9cff" stroke-width="2"/>
+    <text x="1115" y="896" text-anchor="middle" class="node-title">Fresh Allocation Agent</text>
+    <text x="1115" y="925" text-anchor="middle" class="node-copy">reads new state</text>
+
+    <rect x="1300" y="860" width="220" height="95" rx="20" fill="url(#outcome)" stroke="#55d6be" stroke-width="2"/>
+    <text x="1410" y="896" text-anchor="middle" class="node-title">Safe recommendation</text>
+    <text x="1410" y="925" text-anchor="middle" class="node-copy">Neha is now eligible</text>
+  </g>
+  <path d="M1360 785 V822 H1115 V850" class="feedback"/>
+  <path d="M1240 908 H1290" class="arrow"/>
+
+  <text x="76" y="945" class="label">MODEL: interpretation · tool choice · adaptation</text>
+  <text x="76" y="972" class="label">HOST: identity · validation · authorization · idempotency · evidence</text>
+</svg>

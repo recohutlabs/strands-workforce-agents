@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.strands_sessions/
+.workforce/
+.venv*/
+*.db
+*.db-shm
+*.db-wal
+__pycache__/
+*.egg-info/
+dist/
+build/
