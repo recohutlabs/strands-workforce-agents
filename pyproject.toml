@@ -55,6 +55,7 @@ all = [
 Homepage = "https://github.com/recohutlabs/strands-workforce-agents"
 Repository = "https://github.com/recohutlabs/strands-workforce-agents"
 Issues = "https://github.com/recohutlabs/strands-workforce-agents/issues"
+Article = "https://medium.com/recohut-ai-labs/the-best-thing-our-task-allocation-agent-did-was-refuse-2c68a8754c49"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/strands_workforce"]

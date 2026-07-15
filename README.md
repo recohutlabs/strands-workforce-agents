@@ -6,6 +6,8 @@
 
 ![A responsible allocation agent pauses an unsafe match and opens an evidence-backed path to readiness](docs/assets/social-preview.jpg)
 
+**Companion article:** [The Best Thing Our Task-Allocation Agent Did Was Refuse](https://medium.com/recohut-ai-labs/the-best-thing-our-task-allocation-agent-did-was-refuse-2c68a8754c49)
+
 An executable teaching repository for a useful Strands progression:
 
 > evidence-grounded recommendation → exact Slack approval → durable pause/resume → verified skill development → safe recommendation
